@@ -1,5 +1,17 @@
 # Assets Needed
 ## Images
-
+-
+-
+-
+-
+-
+-
+-
 ## Audio
-
+-
+-
+-
+-
+-
+-
+-
