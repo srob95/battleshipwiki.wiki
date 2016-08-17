@@ -4,6 +4,7 @@
 * Liam 101106174 
 * Josh 100641182 
 * Sam 7671318 
-* Shane 7666586 
+* Shane 7666586
 
-![the a team](https://c2.staticflickr.com/6/5167/5285156871_1dedaa0518_b.jpg)
+> You miss 100% of shots you dont take - Ghandi
+
