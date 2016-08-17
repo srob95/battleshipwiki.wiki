@@ -1,0 +1,3 @@
+# **Summary**
+
+The objective of this game it to sink the entirety of the opponents navel force before the opponents manages to sink all the players ships. Player and opponent will take turns guessing a point on a grid with a numerical and aphabectial value known as co-ordiantes. Once the entire length of the ship has been hit using these co-ordinates the ship is classified as being sunk this process repeats till all ships are sunk on either the players or the opponents side.
