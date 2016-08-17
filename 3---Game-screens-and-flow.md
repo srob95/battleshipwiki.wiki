@@ -1,4 +1,4 @@
 # Game Screens
 
 ## Starting Screen
-![Start Screen](http://imgur.com/wXApDPP)
+![Start Screen](http://imgur.com/wXApDPP.png)
