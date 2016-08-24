@@ -1,12 +1,14 @@
 # Known Issues
 
-loading screens
+Bugs found
 
-setup when its for diffiuculty
+setup only changes diffiuculty
 
 doesnt save high scores resest each time the game is loaded
 
-clicker off center where you click is not where the boat appears it is at least 4 squares down
+clicker off center 
+
+where you click is not where the boat appears it is at least 4 squares down
 
 a one square boat
 
