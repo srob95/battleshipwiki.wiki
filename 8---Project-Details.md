@@ -8,6 +8,8 @@
 * Resources/panels //File containing all the panel resources
 * Resources/sounds //File containing all the sound resources
 
+***
+
 * src/DeploymentController.vb //Code relating to the players actions during the deployment phase
 * src/DiscoveryController.vb //Code relating to the battle phase
 * src/EndingGameController.vb //Code relating to the end game interactions
@@ -19,10 +21,12 @@
 * src/MenuController.vb //Code relating to the drawing and user interactions in the menu's
 * src/UtilityFunctions.vb //Code relating to drawing and interacting with the mouse
 
+***
 
-*build.sh //Compiles the program from console (git Bash)
-*run.sh // Runs the program from console (git Bash)
+* build.sh //Compiles the program from console (git Bash)
+* run.sh // Runs the program from console (git Bash)
 
+***
 
 * Converting from VB to C# http://converter.telerik.com/ googlefu is best
 
