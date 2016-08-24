@@ -24,3 +24,5 @@
 *run.sh // Runs the program from console (git Bash)
 
 
+* Converting from VB to C# http://converter.telerik.com/ googlefu is best
+
