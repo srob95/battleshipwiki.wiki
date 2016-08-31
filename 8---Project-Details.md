@@ -28,5 +28,10 @@
 
 ***
 
-* Converting from VB to C# http://converter.telerik.com/ googlefu is best
+### Converting from VB to C# 
+* http://converter.telerik.com/
+* http://www.developerfusion.com/tools/convert/vb-to-csharp/
+* http://www.carlosag.net/tools/codetranslator/
+* http://codeconverter.sharpdevelop.net/SnippetConverter.aspx
+
 
