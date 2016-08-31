@@ -38,8 +38,8 @@
     End Property
 
 **Adapter.vb**
-#Region "ISeaGrid Members"
-#End Region
+Region "ISeaGrid Members"
+End Region
 
 **Player.vb**
 
@@ -57,6 +57,7 @@
     End Sub
 
 **utilityFunction.vb**
+
 ''' </summary>
 Module UtilityFunctions
     Public Const FIELD_TOP As Integer = 122
@@ -91,6 +92,7 @@ Module UtilityFunctions
     Public Const FRAMES_PER_CELL As Integer = 8
 
 **GameResources.vb**
+
 some of it has comments its just very little
 
 
