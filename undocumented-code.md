@@ -38,6 +38,7 @@
     End Property
 
 **Adapter.vb**
+
 Region "ISeaGrid Members"
 End Region
 
