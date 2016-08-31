@@ -7,6 +7,7 @@
     End Sub
 
 **AiHardPlayer.vb**
+
     Private _CurrentState As AIStates = AIStates.Searching
     Private _Targets As New Stack(Of Target)()
     Private _LastHit As New List(Of Target)()
