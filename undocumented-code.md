@@ -40,6 +40,7 @@
 **Adapter.vb**
 
 Region "ISeaGrid Members"
+
 End Region
 
 **Player.vb**
