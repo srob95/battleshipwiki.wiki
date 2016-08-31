@@ -61,36 +61,53 @@ End Region
 **utilityFunction.vb**
 
 ''' </summary>
+
 Module UtilityFunctions
+
     Public Const FIELD_TOP As Integer = 122
+
     Public Const FIELD_LEFT As Integer = 349
+
     Public Const FIELD_WIDTH As Integer = 418
+
     Public Const FIELD_HEIGHT As Integer = 418
 
     Public Const MESSAGE_TOP As Integer = 548
 
     Public Const CELL_WIDTH As Integer = 40
+
     Public Const CELL_HEIGHT As Integer = 40
+
     Public Const CELL_GAP As Integer = 2
 
     Public Const SHIP_GAP As Integer = 3
 
     Private ReadOnly SMALL_SEA As Color = SwinGame.RGBAColor(6, 60, 94, 255)
+
     Private ReadOnly SMALL_SHIP As Color = Color.Gray
+
     Private ReadOnly SMALL_MISS As Color = SwinGame.RGBAColor(1, 147, 220, 255)
+
     Private ReadOnly SMALL_HIT As Color = SwinGame.RGBAColor(169, 24, 37, 255)
 
     Private ReadOnly LARGE_SEA As Color = SwinGame.RGBAColor(6, 60, 94, 255)
+
     Private ReadOnly LARGE_SHIP As Color = Color.Gray
+
     Private ReadOnly LARGE_MISS As Color = SwinGame.RGBAColor(1, 147, 220, 255)
+
     Private ReadOnly LARGE_HIT As Color = SwinGame.RGBAColor(252, 2, 3, 255)
 
     Private ReadOnly OUTLINE_COLOR As Color = SwinGame.RGBAColor(5, 55, 88, 255)
+
     Private ReadOnly SHIP_FILL_COLOR As Color = Color.Gray
+
     Private ReadOnly SHIP_OUTLINE_COLOR As Color = Color.White
+
     Private ReadOnly MESSAGE_COLOR As Color = SwinGame.RGBAColor(2, 167, 252, 255)
 
     Public Const ANIMATION_CELLS As Integer = 7
+
     Public Const FRAMES_PER_CELL As Integer = 8
 
 **GameResources.vb**
