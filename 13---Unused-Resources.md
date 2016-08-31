@@ -6,5 +6,4 @@
 * Resources/images/FileDialog_Background.jpg
 * Resources/images/FileDialog_Inactive.jpg
 * Resources/sounds/lose.wav
-* Resources/sounds/winner.wav
 * Resources/sounds/error.wav
